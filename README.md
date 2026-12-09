@@ -14,5 +14,5 @@ ML Engineer in Turin, Italy. I build AI systems that run in production, end to e
  
 M.Sc. in Mathematical Engineering, Politecnico di Torino. I work daily with AI coding tools (Claude Code); design, evaluation and testing are on me.
  
-📫 [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/)
+📫 [LinkedIn](https://www.linkedin.com/in/filippo-buffa-78bb02228/)
  
